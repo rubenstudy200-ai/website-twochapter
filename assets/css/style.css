@@ -2679,6 +2679,10 @@ a:focus-visible .media-zoom::before,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .album-grid--home > .album-card--end {
+    grid-column: 2;
+  }
+
   .work-grid,
   .portfolio-grid,
   .work-grid.is-filtered,
@@ -2742,6 +2746,10 @@ a:focus-visible .media-zoom::before,
 
   .album-grid {
     grid-template-columns: 1fr;
+  }
+
+  .album-grid--home > .album-card--end {
+    grid-column: auto;
   }
 
   .service-preview {
