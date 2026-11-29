@@ -1885,6 +1885,16 @@ a:focus-visible .media-zoom::before,
   flex: none;
 }
 
+.album-grid--home .album-card__title {
+  min-height: 2.4em;
+}
+
+@media (max-width: 1100px) {
+  .album-grid--home .album-card__title {
+    font-size: 1rem;
+  }
+}
+
 .album-back {
   margin-bottom: clamp(18px, 2.5vw, 28px);
 }
