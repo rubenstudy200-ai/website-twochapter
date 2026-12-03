@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio admin — TWOCHAPTER</title>
+  <meta name="description" content="TWOCHAPTER studio overview.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=61">
+  <link rel="stylesheet" href="assets/css/portal.css?v=7">
+  <script src="assets/js/js-enabled.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header--solid" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="TWOCHAPTER — home">
+        <span class="brand__logo" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav nav--primary" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="info.html">Info</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="reviews.html">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-auth" data-auth-nav>
+          <a class="auth-link" href="login.html" data-auth-login hidden>Login</a>
+          <a class="auth-link" href="dashboard.html" data-auth-dashboard hidden>Dashboard</a>
+          <button class="auth-link auth-link--button" type="button" data-auth-logout hidden>Logout</button>
+        </div>
+        <a class="btn btn--pill" href="dashboard.html#new-inquiry">Book</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" data-menu-open>
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-drawer" id="nav-drawer" aria-hidden="true" data-drawer>
+    <div class="container nav-drawer__head">
+      <a class="brand" href="index.html" aria-label="TWOCHAPTER — home">
+        <span class="brand__logo" aria-hidden="true"></span>
+      </a>
+      <button class="nav-drawer__close" type="button" data-menu-close>
+        Close <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+    <nav class="container nav-drawer__nav" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="info.html">Info</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="dashboard.html#new-inquiry">Book a session</a>
+    </nav>
+    <div class="container nav-drawer__auth" data-auth-nav>
+      <a class="auth-link" href="login.html" data-auth-login hidden>Login</a>
+      <a class="auth-link" href="dashboard.html" data-auth-dashboard hidden>Dashboard</a>
+      <button class="auth-link auth-link--button" type="button" data-auth-logout hidden>Logout</button>
+    </div>
+  </div>
+
+  <main id="main" class="portal-main">
+    <section class="page-hero">
+      <div class="container portal-top">
+        <div>
+          <p class="portal-eyebrow">Studio admin</p>
+          <h1 class="display-2">The whole <em class="italic">story.</em></h1>
+          <p class="portal-lede">
+            Signed in as <span data-admin-name>Admin</span>
+            <span class="text-muted">(<span data-admin-email></span>)</span>.
+          </p>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="dashboard.html">Customer view</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="portal-section" aria-label="Studio overview">
+      <div class="container portal-body">
+        <div class="notice is-hidden" data-admin-notice role="alert" hidden></div>
+
+        <div class="panel panel--muted" data-admin-loading>
+          <div class="loading-bar" role="progressbar" aria-label="Loading studio overview"></div>
+          <p class="portal-status">Loading the studio overview…</p>
+        </div>
+
+        <div class="stat-grid" aria-label="Overview counts">
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="customers">—</span>
+            <span class="stat-card__label">Customers</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="new">—</span>
+            <span class="stat-card__label">New inquiries (7 days)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="pending">—</span>
+            <span class="stat-card__label">Pending</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" data-count="confirmed">—</span>
+            <span class="stat-card__label">Confirmed</span>
+          </div>
+        </div>
+
+        <div class="admin-tabs" role="tablist" aria-label="Admin sections">
+          <button class="filter" id="tab-inquiries" type="button" role="tab" aria-selected="true" aria-controls="panel-inquiries" data-admin-tab="inquiries">Inquiries</button>
+          <button class="filter" id="tab-customers" type="button" role="tab" aria-selected="false" aria-controls="panel-customers" tabindex="-1" data-admin-tab="customers">Customers</button>
+          <button class="filter" id="tab-schedule" type="button" role="tab" aria-selected="false" aria-controls="panel-schedule" tabindex="-1" data-admin-tab="schedule">Schedule</button>
+        </div>
+
+        <div class="panel" id="panel-inquiries" role="tabpanel" aria-labelledby="tab-inquiries" data-admin-panel="inquiries">
+          <div class="panel__head">
+            <h2 class="panel__title">Inquiries</h2>
+            <span class="panel__meta"><span data-inquiry-count>0</span> total · status changes email the customer</span>
+          </div>
+
+          <div class="admin-toolbar">
+            <div class="field admin-toolbar__search">
+              <label class="sr-only" for="admin-inquiry-search">Search inquiries</label>
+              <input type="search" id="admin-inquiry-search" placeholder="Search customer, service, location…" autocomplete="off" data-inquiry-search>
+            </div>
+            <div class="field admin-toolbar__select">
+              <label class="sr-only" for="admin-inquiry-filter">Filter inquiries by status</label>
+              <select id="admin-inquiry-filter" data-inquiry-filter>
+                <option value="">All statuses</option>
+                <option value="pending">Pending</option>
+                <option value="confirmed">Confirmed</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </div>
+            <button class="btn admin-toolbar__export" type="button" data-export-inquiries>Export CSV</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table admin-table admin-table--inquiries">
+              <caption class="sr-only">All customer inquiries</caption>
+              <thead>
+                <tr>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-inquiries="customer">Customer</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-inquiries="service">Service</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-inquiries="preferred_date">Preferred date</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-inquiries="location">Location</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-inquiries="group_size">Group</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-inquiries="status">Status</button></th>
+                  <th scope="col" aria-sort="descending"><button class="sort-button" type="button" data-sort-inquiries="created_at">Submitted</button></th>
+                  <th scope="col"><span class="sr-only">Details</span></th>
+                </tr>
+              </thead>
+              <tbody data-inquiry-rows></tbody>
+            </table>
+          </div>
+
+          <div class="empty-state" data-inquiry-empty hidden>
+            <p>No inquiries match this view yet. New requests will appear here automatically.</p>
+          </div>
+          <p class="portal-status" data-inquiry-list-status role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="panel" id="panel-customers" role="tabpanel" aria-labelledby="tab-customers" data-admin-panel="customers" hidden>
+          <div class="panel__head">
+            <h2 class="panel__title">Customers</h2>
+            <span class="panel__meta"><span data-customer-count>0</span> total</span>
+          </div>
+
+          <div class="admin-toolbar">
+            <div class="field admin-toolbar__search">
+              <label class="sr-only" for="admin-customer-search">Search customers</label>
+              <input type="search" id="admin-customer-search" placeholder="Search name, email, phone…" autocomplete="off" data-customer-search>
+            </div>
+            <button class="btn admin-toolbar__export" type="button" data-export-customers>Export CSV</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table admin-table admin-table--customers">
+              <caption class="sr-only">All customers</caption>
+              <thead>
+                <tr>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-customers="name">Name</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-customers="email">Email</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-customers="phone">Phone</button></th>
+                  <th scope="col" aria-sort="descending"><button class="sort-button" type="button" data-sort-customers="created_at">Registered</button></th>
+                  <th scope="col" aria-sort="none"><button class="sort-button" type="button" data-sort-customers="inquiries">Inquiries</button></th>
+                </tr>
+              </thead>
+              <tbody data-customer-rows></tbody>
+            </table>
+          </div>
+
+          <div class="empty-state" data-customer-empty hidden>
+            <p>No customers match this view yet.</p>
+          </div>
+          <p class="portal-status" data-customer-list-status role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="panel" id="panel-schedule" role="tabpanel" aria-labelledby="tab-schedule" data-admin-panel="schedule" hidden>
+          <div class="panel__head">
+            <h2 class="panel__title">Availability</h2>
+            <span class="panel__meta"><a href="schedule.html">Open full page</a></span>
+          </div>
+
+          <p class="portal-status" data-schedule-status role="status" aria-live="polite"></p>
+
+          <div class="schedule" data-schedule-calendar>
+            <div class="schedule__toolbar">
+              <button class="schedule__nav" type="button" data-schedule-prev aria-label="Previous month">←</button>
+              <h3 class="schedule__month" data-schedule-month>—</h3>
+              <button class="schedule__nav" type="button" data-schedule-next aria-label="Next month">→</button>
+              <button class="schedule__today" type="button" data-schedule-today>Today</button>
+            </div>
+
+            <div class="schedule__legend">
+              <span><i class="schedule__swatch schedule__swatch--available" aria-hidden="true"></i>Available</span>
+              <span><i class="schedule__swatch schedule__swatch--booked" aria-hidden="true"></i>Booked</span>
+              <span><i class="schedule__swatch schedule__swatch--unavailable" aria-hidden="true"></i>Unavailable</span>
+              <span><i class="schedule__swatch schedule__swatch--past" aria-hidden="true"></i>Past</span>
+            </div>
+
+            <div class="schedule__weekdays" aria-hidden="true">
+              <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+            </div>
+
+            <div class="schedule__grid" data-schedule-grid role="list" aria-label="Studio availability calendar"></div>
+            <p class="schedule__hint" data-schedule-hint></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <dialog class="admin-dialog" id="admin-inquiry-dialog" aria-labelledby="admin-dialog-title">
+      <div class="admin-dialog__head">
+        <h2 class="panel__title" id="admin-dialog-title">Inquiry</h2>
+        <button class="admin-dialog__close" type="button" data-dialog-close>Close <span aria-hidden="true">✕</span></button>
+      </div>
+      <div class="admin-dialog__body" data-dialog-body></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-word">TWOCHAPTER</p>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-label">Explore</h2>
+          <a href="index.html">Home</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="info.html">Info</a>
+          <a href="services.html">Services</a>
+        </div>
+        <div>
+          <h2 class="footer-label">Studio</h2>
+          <a href="about.html">About</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+        <div>
+          <h2 class="footer-label">Connect</h2>
+          <a href="dashboard.html#new-inquiry">Book a session</a>
+          <a href="https://www.instagram.com/twochapter.co/" target="_blank" rel="noopener">Instagram @twochapter.co</a>
+          <a href="https://wa.me/6287855354591" target="_blank" rel="noopener">WhatsApp +6287855354591</a>
+          <a href="mailto:twochapter.co@gmail.com">twochapter.co@gmail.com</a>
+        </div>
+        <div>
+          <h2 class="footer-label">Notes</h2>
+          <p>All photographs, films, names, prices, and testimonials on this site are placeholders pending final assets.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> TWOCHAPTER. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/supabase.js?v=1"></script>
+  <script src="assets/js/supabase-client.js?v=1"></script>
+  <script src="assets/js/site-auth.js?v=1"></script>
+  <script src="assets/js/admin.js?v=5"></script>
+  <script src="assets/js/schedule.js?v=3"></script>
+  <script src="assets/js/main.js?v=8"></script>
+</body>
+</html>

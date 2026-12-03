@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Member pages — sign-in required, not for search engines.
+Disallow: /login.html
+Disallow: /dashboard.html
+Disallow: /admin.html
+Disallow: /schedule.html
+Disallow: /contact.html
+Disallow: /demo.html

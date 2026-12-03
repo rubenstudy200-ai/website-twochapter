@@ -1,5 +1,21 @@
-.opencode/
-__pycache__/
-*.pyc
-Thumbs.db
+# Dependencies
+node_modules/
+
+# Local environment (never commit real secrets)
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Vercel
+.vercel/
+
+# OS / editor
 .DS_Store
+Thumbs.db
+*.swp
+.idea/
+
+# Logs
+*.log
+npm-debug.log*

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking system demo — TWOCHAPTER</title>
+  <meta name="description" content="Presentation preview of the TWOCHAPTER booking system with sample data.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=61">
+  <link rel="stylesheet" href="assets/css/portal.css?v=7">
+  <link rel="stylesheet" href="assets/css/demo.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="demo-header">
+    <div class="container demo-header__inner">
+      <a class="brand" href="index.html" aria-label="TWOCHAPTER — home">
+        <span class="brand__logo" aria-hidden="true"></span>
+      </a>
+      <span class="demo-badge">Interactive demo · sample data</span>
+      <div class="demo-header__actions">
+        <a class="auth-link" href="https://twochapter-site.vercel.app/">Live site</a>
+        <a class="btn btn--pill" href="login.html">Sign in</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="demo-main">
+    <section class="container demo-hero">
+      <p class="portal-eyebrow">TWOCHAPTER · booking system</p>
+      <h1 class="display-2">A quiet look <em class="italic">inside.</em></h1>
+      <p class="lede demo-hero__lede">
+        A presentation preview of the client dashboard, admin tools, and availability calendar.
+      </p>
+      <p class="demo-note">
+        This page uses sample data only. It is not connected to the live database, does not send email,
+        and contains no real customer information.
+      </p>
+    </section>
+
+    <div class="container">
+      <div class="admin-tabs demo-tabs" role="tablist" aria-label="Demo sections">
+        <button class="filter" id="demo-tab-dashboard" type="button" role="tab" aria-selected="true" aria-controls="demo-panel-dashboard" data-demo-tab="dashboard">Customer dashboard</button>
+        <button class="filter" id="demo-tab-admin" type="button" role="tab" aria-selected="false" aria-controls="demo-panel-admin" tabindex="-1" data-demo-tab="admin">Admin dashboard</button>
+        <button class="filter" id="demo-tab-schedule" type="button" role="tab" aria-selected="false" aria-controls="demo-panel-schedule" tabindex="-1" data-demo-tab="schedule">Availability</button>
+      </div>
+
+      <!-- CUSTOMER DASHBOARD -->
+      <section class="portal-section demo-section" id="demo-panel-dashboard" role="tabpanel" aria-labelledby="demo-tab-dashboard" data-demo-panel="dashboard">
+        <div class="portal-grid">
+          <aside class="portal-aside">
+            <div class="panel account-card">
+              <div class="avatar" aria-hidden="true" data-demo-account-initials>MA</div>
+              <div class="account-name-row">
+                <p class="account-name" data-demo-account-name>Maya &amp; Arjun</p>
+                <button class="account-edit" type="button" data-demo-account-edit>Edit</button>
+              </div>
+              <p class="account-email">maya@example.com</p>
+              <span class="account-role">Client account</span>
+
+              <form class="account-edit-form" data-demo-account-form hidden>
+                <div class="field">
+                  <label for="demo-profile-name">Name</label>
+                  <input id="demo-profile-name" type="text" value="Maya &amp; Arjun">
+                </div>
+                <div class="account-edit-actions">
+                  <button class="btn btn--solid btn--tiny" type="submit">Save</button>
+                  <button class="btn btn--tiny" type="button" data-demo-account-cancel>Cancel</button>
+                </div>
+              </form>
+
+              <p class="portal-status" data-demo-account-status role="status" aria-live="polite"></p>
+
+              <div class="account-links">
+                <a href="#demo-new-inquiry">Start an inquiry</a>
+                <a href="#demo-tab-schedule">Check availability</a>
+                <a href="https://twochapter-site.vercel.app/login.html">Open live site</a>
+              </div>
+            </div>
+            <p class="portal-status">Member since November 2026</p>
+          </aside>
+
+          <div class="portal-body">
+            <form class="form contact-form" id="demo-new-inquiry" data-demo-form>
+              <div class="form__row">
+                <div class="field">
+                  <label for="demo-phone">Phone / WhatsApp <span class="req">(required)</span></label>
+                  <input id="demo-phone" type="tel" value="+62 812 3456 7890">
+                </div>
+                <div class="field">
+                  <label for="demo-location">Location in Bali <span class="req">(required)</span></label>
+                  <input id="demo-location" type="text" value="Canggu">
+                </div>
+              </div>
+
+              <div class="form__row">
+                <div class="field">
+                  <label for="demo-date">Preferred date <span class="req">(required)</span></label>
+                  <select id="demo-date">
+                    <option>Sat, 12 Dec 2026</option>
+                    <option>Wed, 16 Dec 2026</option>
+                    <option>Fri, 18 Dec 2026</option>
+                    <option>Mon, 21 Dec 2026</option>
+                  </select>
+                  <p class="field__hint">Only dates marked available are shown.</p>
+                </div>
+                <div class="field">
+                  <label for="demo-group">Number of people <span class="req">(required)</span></label>
+                  <input id="demo-group" type="number" value="2">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="demo-service">Please specify what your message is about <span class="req">(required)</span></label>
+                <select id="demo-service">
+                  <option>Couple</option>
+                  <option>Family</option>
+                  <option>Travel</option>
+                  <option>Personal</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="demo-message">Tell us about the session <span class="req">(required)</span></label>
+                <textarea id="demo-message">We’d love to hear a bit about you, your partner, the idea, kind of photos you like to have, etc</textarea>
+              </div>
+
+              <div class="form__row">
+                <div class="field">
+                  <label for="demo-payment">Preferred payment method <span class="req">(required)</span></label>
+                  <select id="demo-payment">
+                    <option>Bank transfer</option>
+                    <option>Credit / debit card</option>
+                    <option>PayPal</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="demo-referral">How did you find us? <span class="req">(required)</span></label>
+                  <select id="demo-referral">
+                    <option>Instagram</option>
+                    <option>Google</option>
+                    <option>Friend / referral</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form__foot">
+                <button class="btn btn--solid" type="button" disabled>Inquire (demo)</button>
+                <span class="note">Fields marked (required) must be completed.</span>
+              </div>
+            </form>
+
+            <div class="panel">
+              <div class="panel__head">
+                <h2 class="panel__title">Your inquiries</h2>
+                <span class="panel__meta">Requests</span>
+              </div>
+              <div class="inquiry-list">
+                <article class="inquiry-item">
+                  <div class="inquiry-item__top">
+                    <h3 class="inquiry-item__title">Couple</h3>
+                    <span class="badge badge--pending">Pending</span>
+                  </div>
+                  <div class="inquiry-meta"><span>12 Dec 2026</span><span>Canggu</span><span>2 people</span></div>
+                  <p class="inquiry-message">A quiet golden-hour session on the beach, something natural and unhurried.</p>
+                  <p class="inquiry-item__foot">Sent 24 Nov 2026</p>
+                </article>
+                <article class="inquiry-item">
+                  <div class="inquiry-item__top">
+                    <h3 class="inquiry-item__title">Family</h3>
+                    <span class="badge badge--confirmed">Confirmed</span>
+                  </div>
+                  <div class="inquiry-meta"><span>03 Jan 2027</span><span>Ubud</span><span>4 people</span></div>
+                  <p class="inquiry-message">A relaxed family session in the rice fields with the children.</p>
+                  <p class="inquiry-item__foot">Sent 18 Nov 2026</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel__head">
+                <h2 class="panel__title">Your bookings</h2>
+                <span class="panel__meta">Confirmed sessions</span>
+              </div>
+              <div class="inquiry-list">
+                <article class="inquiry-item">
+                  <div class="inquiry-item__top">
+                    <h3 class="inquiry-item__title">Family</h3>
+                    <span class="badge badge--confirmed">Confirmed</span>
+                  </div>
+                  <div class="inquiry-meta"><span>03 Jan 2027</span><span>Ubud</span><span>4 people</span></div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN DASHBOARD -->
+      <section class="portal-section demo-section" id="demo-panel-admin" role="tabpanel" aria-labelledby="demo-tab-admin" data-demo-panel="admin" hidden>
+        <div class="portal-body">
+          <div class="stat-grid" aria-label="Overview counts">
+            <div class="stat-card"><span class="stat-card__value">24</span><span class="stat-card__label">Customers</span></div>
+            <div class="stat-card"><span class="stat-card__value">6</span><span class="stat-card__label">New inquiries (7 days)</span></div>
+            <div class="stat-card"><span class="stat-card__value">4</span><span class="stat-card__label">Pending</span></div>
+            <div class="stat-card"><span class="stat-card__value">12</span><span class="stat-card__label">Confirmed</span></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <h2 class="panel__title">Inquiries</h2>
+              <span class="panel__meta">18 total · status changes email the customer</span>
+            </div>
+            <div class="admin-toolbar">
+              <div class="field admin-toolbar__search">
+                <label class="sr-only" for="demo-search">Search inquiries</label>
+                <input id="demo-search" type="search" placeholder="Search customer, service, location…" disabled>
+              </div>
+              <div class="field admin-toolbar__select">
+                <label class="sr-only" for="demo-status-filter">Filter inquiries by status</label>
+                <select id="demo-status-filter" disabled><option>All statuses</option></select>
+              </div>
+              <button class="btn admin-toolbar__export" type="button" disabled>Export CSV</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table admin-table admin-table--inquiries">
+                <caption class="sr-only">Sample inquiries</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Customer</th>
+                    <th scope="col">Service</th>
+                    <th scope="col">Preferred date</th>
+                    <th scope="col">Location</th>
+                    <th scope="col">Group</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Submitted</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><div class="cell-stack"><strong>Maya &amp; Arjun</strong><span class="cell-muted">maya@example.com</span></div></td>
+                    <td>Couple</td><td>12 Dec 2026</td><td>Canggu</td><td>2 people</td>
+                    <td><div class="cell-stack"><span class="badge badge--pending">Pending</span><select class="status-select" data-demo-status><option>Pending</option><option>Confirmed</option><option>Cancelled</option></select></div></td>
+                    <td>24 Nov 2026</td>
+                  </tr>
+                  <tr>
+                    <td><div class="cell-stack"><strong>The Chen Family</strong><span class="cell-muted">chen@example.com</span></div></td>
+                    <td>Family</td><td>03 Jan 2027</td><td>Ubud</td><td>4 people</td>
+                    <td><div class="cell-stack"><span class="badge badge--confirmed">Confirmed</span><select class="status-select" data-demo-status><option>Pending</option><option selected>Confirmed</option><option>Cancelled</option></select></div></td>
+                    <td>18 Nov 2026</td>
+                  </tr>
+                  <tr>
+                    <td><div class="cell-stack"><strong>Daniel Pratama</strong><span class="cell-muted">daniel@example.com</span></div></td>
+                    <td>Personal</td><td>20 Dec 2026</td><td>Uluwatu</td><td>1 person</td>
+                    <td><div class="cell-stack"><span class="badge badge--pending">Pending</span><select class="status-select" data-demo-status><option>Pending</option><option>Confirmed</option><option>Cancelled</option></select></div></td>
+                    <td>22 Nov 2026</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <h2 class="panel__title">Customers</h2>
+              <span class="panel__meta">24 total</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table admin-table admin-table--customers">
+                <caption class="sr-only">Sample customers</caption>
+                <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Phone</th><th scope="col">Registered</th><th scope="col">Inquiries</th></tr></thead>
+                <tbody>
+                  <tr><td><div class="cell-stack"><strong>Maya &amp; Arjun</strong><span class="cell-muted">Customer</span></div></td><td>maya@example.com</td><td>+62 812 3456 7890</td><td>12 Nov 2026</td><td>2</td></tr>
+                  <tr><td><div class="cell-stack"><strong>The Chen Family</strong><span class="cell-muted">Customer</span></div></td><td>chen@example.com</td><td>+65 9123 4567</td><td>09 Nov 2026</td><td>1</td></tr>
+                  <tr><td><div class="cell-stack"><strong>Daniel Pratama</strong><span class="cell-muted">Customer</span></div></td><td>daniel@example.com</td><td>+62 813 2222 1111</td><td>02 Nov 2026</td><td>3</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCHEDULE -->
+      <section class="portal-section demo-section" id="demo-panel-schedule" role="tabpanel" aria-labelledby="demo-tab-schedule" data-demo-panel="schedule" hidden>
+        <div class="panel">
+          <div class="panel__head">
+            <h2 class="panel__title">Studio calendar</h2>
+            <span class="panel__meta">Admin controls</span>
+          </div>
+          <div class="schedule">
+            <div class="schedule__toolbar">
+              <button class="schedule__nav" type="button" aria-label="Previous month" disabled>←</button>
+              <h3 class="schedule__month">December 2026</h3>
+              <button class="schedule__nav" type="button" aria-label="Next month" disabled>→</button>
+              <button class="schedule__today" type="button" disabled>Today</button>
+            </div>
+            <div class="schedule__legend">
+              <span><i class="schedule__swatch schedule__swatch--available" aria-hidden="true"></i>Available</span>
+              <span><i class="schedule__swatch schedule__swatch--booked" aria-hidden="true"></i>Booked</span>
+              <span><i class="schedule__swatch schedule__swatch--unavailable" aria-hidden="true"></i>Unavailable</span>
+              <span><i class="schedule__swatch schedule__swatch--past" aria-hidden="true"></i>Past</span>
+            </div>
+            <div class="schedule__weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+            <div class="schedule__grid" role="list" aria-label="Sample availability calendar">
+              <span class="calendar-day calendar-day--empty" aria-hidden="true"></span>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">1</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">2</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">3</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">4</span></div>
+              <div class="calendar-day is-booked" role="listitem"><span class="calendar-day__number">5</span><span class="calendar-day__dot" aria-hidden="true"></span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">6</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">7</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">8</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">9</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">10</span></div>
+              <div class="calendar-day is-unavailable" role="listitem"><span class="calendar-day__number">11</span><span class="calendar-day__dot" aria-hidden="true"></span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">12</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">13</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">14</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">15</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">16</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">17</span></div>
+              <div class="calendar-day is-booked" role="listitem"><span class="calendar-day__number">18</span><span class="calendar-day__dot" aria-hidden="true"></span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">19</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">20</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">21</span></div>
+              <div class="calendar-day is-booked" role="listitem"><span class="calendar-day__number">22</span><span class="calendar-day__dot" aria-hidden="true"></span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">23</span></div>
+              <div class="calendar-day is-unavailable" role="listitem"><span class="calendar-day__number">24</span><span class="calendar-day__dot" aria-hidden="true"></span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">25</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">26</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">27</span></div>
+              <div class="calendar-day is-unavailable" role="listitem"><span class="calendar-day__number">28</span><span class="calendar-day__dot" aria-hidden="true"></span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">29</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">30</span></div>
+              <div class="calendar-day is-available" role="listitem"><span class="calendar-day__number">31</span></div>
+              <span class="calendar-day calendar-day--empty" aria-hidden="true"></span>
+              <span class="calendar-day calendar-day--empty" aria-hidden="true"></span>
+              <span class="calendar-day calendar-day--empty" aria-hidden="true"></span>
+            </div>
+            <p class="schedule__hint">Clicking a date opens the admin editor. Internal notes are never shown to customers.</p>
+          </div>
+        </div>
+
+        <div class="panel demo-editor">
+          <div class="panel__head">
+            <h2 class="panel__title">Date editor</h2>
+            <span class="panel__meta">Admin only</span>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="demo-edit-status">Availability</label>
+              <select id="demo-edit-status"><option>Unavailable</option><option>Available</option><option>Booked</option></select>
+            </div>
+            <div class="field">
+              <label for="demo-edit-note">Internal note</label>
+              <input id="demo-edit-note" type="text" value="Held for a wedding — not visible to clients">
+            </div>
+          </div>
+          <div class="form__foot">
+            <button class="btn btn--solid" type="button" disabled>Save date (demo)</button>
+            <span class="note">Customers only ever see Available / Booked / Unavailable.</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="container demo-footer__inner">
+      <p>TWOCHAPTER · booking system demo · sample data only</p>
+      <a class="auth-link" href="https://twochapter-site.vercel.app/">Open the live site</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/demo.js?v=2"></script>
+</body>
+</html>

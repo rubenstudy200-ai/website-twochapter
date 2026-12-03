@@ -10,8 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=58">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=61">
+  <link rel="stylesheet" href="assets/css/portal.css?v=7">
+  <script src="assets/js/js-enabled.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,7 +33,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn--pill" href="contact.html">Contact</a>
+        <a class="btn btn--pill" href="dashboard.html#new-inquiry">Book</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" data-menu-open>
           <span class="sr-only">Open menu</span>
           <span class="nav-toggle__bars" aria-hidden="true"></span>
@@ -57,7 +58,7 @@
           <a href="services.html">Services</a>
           <a href="about.html">About</a>
           <a href="reviews.html">Reviews</a>
-          <a href="contact.html">Contact</a>
+          <a href="dashboard.html#new-inquiry">Book a session</a>
     </nav>
   </div>
 
@@ -159,7 +160,7 @@
         </div>
         <div class="cta__aside reveal reveal-delay-1">
           <p>Tell us the dates and we will check availability.</p>
-          <a class="btn btn--light" href="contact.html">Start an inquiry <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--light" href="dashboard.html#new-inquiry">Start an inquiry <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -186,7 +187,7 @@
         </div>
         <div>
           <h2 class="footer-label">Connect</h2>
-          <a href="contact.html">Contact Us</a>
+          <a href="dashboard.html#new-inquiry">Contact Us</a>
           <a href="https://www.instagram.com/twochapter.co/" target="_blank" rel="noopener">Instagram @twochapter.co</a>
           <a href="https://wa.me/6287855354591" target="_blank" rel="noopener">WhatsApp +6287855354591</a>
           <a href="mailto:twochapter.co@gmail.com">twochapter.co@gmail.com</a>
@@ -219,6 +220,9 @@
     </div>
   </dialog>
 
-  <script src="assets/js/main.js?v=6"></script>
+  <script src="assets/vendor/supabase.js?v=1"></script>
+  <script src="assets/js/supabase-client.js?v=1"></script>
+  <script src="assets/js/site-auth.js?v=1"></script>
+  <script src="assets/js/main.js?v=8"></script>
 </body>
 </html>

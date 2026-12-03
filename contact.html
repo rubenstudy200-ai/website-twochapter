@@ -3,240 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact — TWOCHAPTER</title>
-  <meta name="description" content="Contact TWOCHAPTER about a personal, couple, family, travel, sports, or corporate photography session in Bali. Demo form pending endpoint.">
+  <title>Book a session — TWOCHAPTER</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="refresh" content="0; url=dashboard.html#new-inquiry">
+  <link rel="canonical" href="dashboard.html">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=58">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=61">
+  <link rel="stylesheet" href="assets/css/portal.css?v=7">
+  <script src="assets/js/js-enabled.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header site-header--solid" data-header>
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="TWOCHAPTER — home">
-        <span class="brand__logo" aria-hidden="true"></span>
-      </a>
-
-      <nav class="nav nav--primary" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="info.html">Info</a>
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
-        <a href="reviews.html">Reviews</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="btn btn--pill" href="contact.html" aria-current="page">Contact</a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" data-menu-open>
-          <span class="sr-only">Open menu</span>
-          <span class="nav-toggle__bars" aria-hidden="true"></span>
-        </button>
+  <main id="main" class="section">
+    <div class="container redirect-page">
+      <p class="portal-eyebrow">TWOCHAPTER</p>
+      <h1 class="display-2">Bookings now live in your dashboard.</h1>
+      <p class="lede prose redirect-page__lede">
+        The contact page has moved. Sign in with Google to send an inquiry and follow its status.
+      </p>
+      <div class="btn-row redirect-page__actions">
+        <a class="btn btn--solid" href="dashboard.html#new-inquiry">Go to your dashboard <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn" href="index.html">Back to home</a>
       </div>
+      <noscript>
+        <p class="portal-status">If you are not redirected automatically, use the dashboard button above.</p>
+      </noscript>
     </div>
-  </header>
-
-  <div class="nav-drawer" id="nav-drawer" aria-hidden="true" data-drawer>
-    <div class="container nav-drawer__head">
-      <a class="brand" href="index.html" aria-label="TWOCHAPTER — home">
-        <span class="brand__logo" aria-hidden="true"></span>
-      </a>
-      <button class="nav-drawer__close" type="button" data-menu-close>
-        Close <span aria-hidden="true">✕</span>
-      </button>
-    </div>
-        <nav class="container nav-drawer__nav" aria-label="Mobile">
-          <a href="index.html">Home</a>
-          <a href="portfolio.html">Portfolio</a>
-          <a href="info.html">Info</a>
-          <a href="services.html">Services</a>
-          <a href="about.html">About</a>
-          <a href="reviews.html">Reviews</a>
-          <a href="contact.html" aria-current="page">Contact</a>
-    </nav>
-  </div>
-
-  <main id="main">
-    <section class="page-hero">
-      <div class="container">
-        <div class="page-hero__top">
-          <h1 class="display-2 reveal">Contact Us</h1>
-        </div>
-        <p class="lede reveal">A few details are enough to start. We will reply with availability, a recommendation, and a clear quote.</p>
-      </div>
-    </section>
-
-    <section class="section section--tight" aria-labelledby="form-title">
-      <div class="container">
-        <h2 class="sr-only" id="form-title">Send an Inquiry</h2>
-
-        <form class="form form--page reveal reveal-delay-1" data-form novalidate>
-          <div class="form__row">
-            <div class="field">
-              <label for="name">Name <span class="req" aria-hidden="true">(required)</span></label>
-              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
-              <p class="field__error" id="name-error">Please enter your name.</p>
-            </div>
-            <div class="field">
-              <label for="email">Email <span class="req" aria-hidden="true">(required)</span></label>
-              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
-              <p class="field__error" id="email-error">Please enter a valid email address.</p>
-            </div>
-          </div>
-
-          <div class="form__row">
-            <div class="field">
-              <label for="country">Country <span class="req" aria-hidden="true">(required)</span></label>
-              <input type="text" id="country" name="country" autocomplete="country-name" required aria-describedby="country-error">
-              <p class="field__error" id="country-error">Please enter your country.</p>
-            </div>
-            <div class="field">
-              <label for="phone">Phone / WhatsApp (+ country code)</label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel">
-            </div>
-          </div>
-
-          <div class="form__row">
-            <div class="field">
-              <label for="date">Preferred date</label>
-              <input type="date" id="date" name="date">
-            </div>
-            <div class="field">
-              <label for="people">Number of people</label>
-              <input type="text" id="people" name="people" inputmode="numeric" placeholder="e.g. 2">
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="session">Please specify what your message is about <span class="req" aria-hidden="true">(required)</span></label>
-            <select id="session" name="session" required aria-describedby="session-error">
-              <option value="">–</option>
-              <option value="personal">Personal</option>
-              <option value="couple">Couple</option>
-              <option value="family">Family</option>
-              <option value="travel">Travel</option>
-              <option value="sports">Sports</option>
-              <option value="corporate">Corporate &amp; Events</option>
-              <option value="unsure">Other / not sure yet</option>
-            </select>
-            <p class="field__error" id="session-error">Please choose what your message is about.</p>
-          </div>
-
-          <div class="field">
-            <label class="sr-only" for="message">Your message</label>
-            <textarea id="message" name="message" placeholder="We’d love to hear a bit about you, your partner, the idea, kind of photos you like to have, etc" required aria-describedby="message-error"></textarea>
-            <p class="field__error" id="message-error">Please add a short message.</p>
-          </div>
-
-          <div class="form__row">
-            <div class="field">
-              <label for="payment">What’s your preferred payment method <span class="req" aria-hidden="true">(required)</span></label>
-              <select id="payment" name="payment" required aria-describedby="payment-error">
-                <option value="">–</option>
-                <option value="bank">Bank transfer</option>
-                <option value="card">Credit / debit card</option>
-                <option value="paypal">PayPal</option>
-                <option value="other">Other</option>
-              </select>
-              <p class="field__error" id="payment-error">Please choose a payment method.</p>
-            </div>
-            <div class="field">
-              <label for="referral">How did you find us? <span class="req" aria-hidden="true">(required)</span></label>
-              <select id="referral" name="referral" required aria-describedby="referral-error">
-                <option value="">–</option>
-                <option value="instagram">Instagram</option>
-                <option value="google">Google</option>
-                <option value="friend">Friend / referral</option>
-                <option value="other">Other</option>
-              </select>
-              <p class="field__error" id="referral-error">Please tell us how you found us.</p>
-            </div>
-          </div>
-
-          <div class="honeypot" aria-hidden="true">
-            <label for="website">Website</label>
-            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-          </div>
-
-          <div class="form__foot">
-            <button class="btn btn--solid" type="submit">Inquire <span class="arrow" aria-hidden="true">→</span></button>
-            <span class="note">Fields marked (required) must be completed.</span>
-          </div>
-
-          <p class="form__status" data-form-status role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section section--tight" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="section-head__copy">
-            <h2 class="display-2" id="faq-title">Before You Send.</h2>
-          </div>
-        </div>
-        <div class="faq reveal">
-          <details>
-            <summary>How quickly will you reply?</summary>
-            <p>Within <span class="placeholder">[X]</span> hours, Bali time, Monday to Saturday. If your date is within the next two weeks, mention it in the message.</p>
-          </details>
-          <details>
-            <summary>Do you hold dates without a deposit?</summary>
-            <p><span class="placeholder">[HOLD POLICY — how long a date can be held and what secures it.]</span></p>
-          </details>
-          <details>
-            <summary>Can you help with locations and timing?</summary>
-            <p>Yes. Once we know where you are staying, we will suggest a route and a start time based on the light.</p>
-          </details>
-        </div>
-      </div>
-    </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <p class="footer-word">TWOCHAPTER</p>
-      </div>
-
-      <div class="footer-grid">
-        <div>
-          <h2 class="footer-label">Explore</h2>
-          <a href="index.html">Home</a>
-          <a href="portfolio.html">Portfolio</a>
-          <a href="info.html">Info</a>
-          <a href="services.html">Services</a>
-        </div>
-        <div>
-          <h2 class="footer-label">Studio</h2>
-          <a href="about.html">About</a>
-          <a href="reviews.html">Reviews</a>
-        </div>
-        <div>
-          <h2 class="footer-label">Connect</h2>
-          <a href="contact.html">Contact Us</a>
-          <a href="https://www.instagram.com/twochapter.co/" target="_blank" rel="noopener">Instagram @twochapter.co</a>
-          <a href="https://wa.me/6287855354591" target="_blank" rel="noopener">WhatsApp +6287855354591</a>
-          <a href="mailto:twochapter.co@gmail.com">twochapter.co@gmail.com</a>
-        </div>
-        <div>
-          <h2 class="footer-label">Notes</h2>
-          <p>All photographs, films, names, prices, and testimonials on this site are placeholders pending final assets.</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© <span data-year>2026</span> TWOCHAPTER. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/js/main.js?v=6"></script>
 </body>
 </html>

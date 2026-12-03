@@ -1,0 +1,12 @@
+# Files that must not be served as public static assets.
+.env.example
+supabase/
+scripts/
+dev-server.mjs
+README.md
+HANDOFF.md
+qa-*.html
+seed-*.html
+check-*.html
+cleanup-*.html
+email-preview*.html
